@@ -11,7 +11,7 @@ const upload = multer(); // For parsing multipart/form-data
 app.use(express.static(path.join(__dirname, '..')));
 
 // Handle contact form submission
-app.post('/forms/contact.php', upload.none(), async (req, res) => {
+app.post(['/forms/contact.php', '/api/index'], upload.none(), async (req, res) => {
   const { name, email, subject, message } = req.body;
 
   // Basic validation
