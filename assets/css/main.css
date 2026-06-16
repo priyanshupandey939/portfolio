@@ -537,10 +537,16 @@ section,
   font-size: 36px;
   font-weight: 700;
   padding: 0;
-  line-height: 1px;
+  line-height: 1.25;
   margin: 0;
   letter-spacing: 0.5px;
   position: relative;
+}
+
+@media (max-width: 768px) {
+  .section-title h2 {
+    font-size: 28px;
+  }
 }
 
 .section-title h2::after {
